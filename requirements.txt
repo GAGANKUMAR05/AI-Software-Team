@@ -1,0 +1,29 @@
+
+# LLM and Agent Framework
+langchain
+langchain-openai
+langgraph
+
+# MCP Integration
+langchain-mcp-adapters
+
+# RAG and Vector Database
+qdrant-client
+langchain-qdrant
+
+# Backend REST API
+fastapi
+uvicorn[standard]
+
+# PostgreSQL and ORM
+sqlalchemy
+psycopg[binary]
+
+# LangGraph PostgreSQL Persistence
+langgraph-checkpoint-postgres
+
+# Monitoring and Observability
+langsmith
+
+# Environment Configuration
+python-dotenv
